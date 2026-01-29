@@ -1,6 +1,7 @@
 # MANAGER_ERROR
 
 Workflow **n8n** de **monitoring d’erreurs** : il détecte automatiquement les échecs d’exécution et envoie des **notifications** (email HTML + option Telegram), puis peut **classer** les emails (labels).
+
 ---
 
 ## 🧩 Objectif
